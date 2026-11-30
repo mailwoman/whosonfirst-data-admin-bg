@@ -27,6 +27,12 @@
     "lbl:bbox":"25.33,42.91333,25.37,42.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486516828310: \"3a2bc9eb-651c-42c7-83c3-70dabf74bcd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,6 +77,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":729126,
+        "ovtr:id":"3a2bc9eb-651c-42c7-83c3-70dabf74bcd0",
         "wk:page":"Michkovtsi"
     },
     "wof:country":"BG",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1243590581,
-    "wof:lastmodified":1566614208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Michkovtsi",
     "wof:parent_id":85681797,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.50776,42.67671,27.54776,42.71671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097298857689: \"d220a73d-3953-4e68-9a65-60e993159223\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":731568
+        "gn:id":731568,
+        "ovtr:id":"d220a73d-3953-4e68-9a65-60e993159223"
     },
     "wof:country":"BG",
     "wof:geomhash":"6545f78568da8340d65976e1a13e13db",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326965107,
-    "wof:lastmodified":1566613643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gaberevo",
     "wof:parent_id":85681805,
     "wof:placetype":"locality",

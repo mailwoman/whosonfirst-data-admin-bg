@@ -26,6 +26,12 @@
     "lbl:bbox":"24.81333,43.13,24.85333,43.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679935141608: \"54c1b83f-73ce-48e2-8b89-1c8fa075a05e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":731111
+        "gn:id":731111,
+        "ovtr:id":"54c1b83f-73ce-48e2-8b89-1c8fa075a05e"
     },
     "wof:country":"BG",
     "wof:geomhash":"5cb73efcc25a8077ea9268784dafff67",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226177405,
-    "wof:lastmodified":1566614272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gostina",
     "wof:parent_id":85681811,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"25.28,42.91333,25.32,42.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339369318408: \"cef57884-668b-4fd3-be7b-f0d27029eff9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":731494
+        "gn:id":731494,
+        "ovtr:id":"cef57884-668b-4fd3-be7b-f0d27029eff9"
     },
     "wof:country":"BG",
     "wof:geomhash":"f196972e8ff6dac150d7db6ef7b7ce9e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360016537,
-    "wof:lastmodified":1566613991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gaykinite",
     "wof:parent_id":85681797,
     "wof:placetype":"locality",

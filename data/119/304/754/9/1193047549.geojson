@@ -27,6 +27,12 @@
     "lbl:bbox":"24.13,42.91333,24.17,42.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745868163991: \"0eaa3224-42ba-4592-816c-687b382477b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":731292
+        "gn:id":731292,
+        "ovtr:id":"0eaa3224-42ba-4592-816c-687b382477b0"
     },
     "wof:country":"BG",
     "wof:geomhash":"896981f6dba61fbf2589b78ff9bf39d0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193047549,
-    "wof:lastmodified":1566613908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golyamo Osoe",
     "wof:parent_id":85681811,
     "wof:placetype":"locality",

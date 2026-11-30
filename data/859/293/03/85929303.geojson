@@ -15,6 +15,16 @@
     "lbl:latitude":42.646205,
     "lbl:longitude":23.351627,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929303 name=\u0421\u0442\u0443\u0434\u0435\u043d\u0442\u0441\u043a\u0438 \u043a\u0443\u043b\u0442\u0443\u0440\u043d\u0438 \u0446\u0435\u043d\u0442\u0430\u0440 \u0411\u0435\u043e\u0433\u0440\u0430\u0434 language=srp privateuse=preferred: \"These rows name the Student Cultural Centre in Belgrade, Serbia, which the record's wd:id Q3500923 points at, and not the Sofia district.\"",
+            "property":"name:srp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85929303 name=Studentski kulturni centar language=fra privateuse=preferred: \"These rows name the Student Cultural Centre in Belgrade, Serbia, which the record's wd:id Q3500923 points at, and not the Sofia district.\"",
+            "property":"name:fra_x_preferred"
+        }
+    ],
     "mps:latitude":42.658202,
     "mps:longitude":23.345863,
     "mz:hierarchy_label":0,
@@ -32,12 +42,6 @@
     ],
     "name:eng_x_preferred":[
         "Studentski"
-    ],
-    "name:fra_x_preferred":[
-        "Studentski kulturni centar"
-    ],
-    "name:srp_x_preferred":[
-        "\u0421\u0442\u0443\u0434\u0435\u043d\u0442\u0441\u043a\u0438 \u043a\u0443\u043b\u0442\u0443\u0440\u043d\u0438 \u0446\u0435\u043d\u0442\u0430\u0440 \u0411\u0435\u043e\u0433\u0440\u0430\u0434"
     ],
     "qs:gn_adm0_cc":"BG",
     "qs:gn_id":0,
@@ -100,7 +104,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1582345657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Studentski",
     "wof:parent_id":101748887,
     "wof:placetype":"neighbourhood",

@@ -26,6 +26,12 @@
     "lbl:bbox":"25.23491,41.30341,25.27491,41.34341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366919873792: \"41265d8d-a064-423f-8276-ce50cfcc3b08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11342212
+        "gn:id":11342212,
+        "ovtr:id":"41265d8d-a064-423f-8276-ce50cfcc3b08"
     },
     "wof:country":"BG",
     "wof:geomhash":"490cdc7eaa33c7957fa25d3955c510b7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309745915,
-    "wof:lastmodified":1566614160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godomanska Mahala",
     "wof:parent_id":85681745,
     "wof:placetype":"locality",

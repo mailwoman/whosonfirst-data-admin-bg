@@ -27,6 +27,12 @@
     "lbl:bbox":"27.44667,43.19667,27.48667,43.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840465722646: \"1b474eb3-71f4-4d72-b4c0-a0023f6857ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":728282
+        "gn:id":728282,
+        "ovtr:id":"1b474eb3-71f4-4d72-b4c0-a0023f6857ce"
     },
     "wof:country":"BG",
     "wof:geomhash":"2d3cfd963018fa6d78a0dd9f57513446",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209953479,
-    "wof:lastmodified":1566613870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrovdol",
     "wof:parent_id":85681847,
     "wof:placetype":"locality",

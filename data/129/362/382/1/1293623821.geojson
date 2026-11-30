@@ -28,6 +28,12 @@
     "lbl:bbox":"25.13,43.48213,25.17,43.52213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607267716538: \"f9eed4b7-f5b1-4b3f-8e7d-7c7345e74981\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":726794
+        "gn:id":726794,
+        "ovtr:id":"f9eed4b7-f5b1-4b3f-8e7d-7c7345e74981"
     },
     "wof:country":"BG",
     "wof:geomhash":"0dc5a6e3a47811c18046d86c2b85f2de",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293623821,
-    "wof:lastmodified":1566613726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stezherovo",
     "wof:parent_id":85681835,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"25.31333,41.68,25.35333,41.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929294277252: \"d7b63549-2791-45c5-8271-d0c310cfecce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":725426
+        "gn:id":725426,
+        "ovtr:id":"d7b63549-2791-45c5-8271-d0c310cfecce"
     },
     "wof:country":"BG",
     "wof:geomhash":"3c1cb9be0eefbe8aaca742b36f937052",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209549835,
-    "wof:lastmodified":1566613836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaychina",
     "wof:parent_id":85633001,
     "wof:placetype":"locality",

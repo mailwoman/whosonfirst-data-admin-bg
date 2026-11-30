@@ -27,6 +27,12 @@
     "lbl:bbox":"24.11333,42.96333,24.15333,43.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572546954923: \"d24265a1-01c5-41a3-97a8-671143c47dd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":729065
+        "gn:id":729065,
+        "ovtr:id":"d24265a1-01c5-41a3-97a8-671143c47dd4"
     },
     "wof:country":"BG",
     "wof:geomhash":"6fc9518bfe7fca1a1e9c36ae198f927e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259719733,
-    "wof:lastmodified":1566614252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miriovets",
     "wof:parent_id":85681811,
     "wof:placetype":"locality",

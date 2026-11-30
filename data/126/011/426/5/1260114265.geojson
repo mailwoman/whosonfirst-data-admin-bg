@@ -26,6 +26,12 @@
     "lbl:bbox":"24.99667,42.88,25.03667,42.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843599057866: \"f734e05e-ac73-41aa-9a29-e395f88f5047\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":730567
+        "gn:id":730567,
+        "ovtr:id":"f734e05e-ac73-41aa-9a29-e395f88f5047"
     },
     "wof:country":"BG",
     "wof:geomhash":"15869a0fba99ee8512638197b12dfbc9",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260114265,
-    "wof:lastmodified":1566613935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kariyata",
     "wof:parent_id":85681797,
     "wof:placetype":"locality",
